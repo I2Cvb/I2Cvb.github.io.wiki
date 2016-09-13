@@ -10,8 +10,10 @@ digraph G {
         2 -> 6;
         6 -> 10[style=dashed,label="+3"];
         10 -> 4;
-        JB[shape=plaintext;label="Jeckyll-bootstrap"];
-        JB4S;
+        JB[shape=plaintext, label="Jeckyll-bootstrap"];
+        JBTheme[shape=plaintext, label="JB-Theme"];
+        JB4S[shape=plaintext, label="Jeckyll-bootstrap-4-scholars"];
+        JBT-i2cvb[shape=plaintext, label="JB-I2Cvb-Theme"];
         JB -> JB4S [label=fork];
 }
 )
