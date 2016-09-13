@@ -4,12 +4,6 @@ digraph G {
         bgcolor="transparent";
         node[width=0.15,height=0.15,shape=point];
         edge[weight=2,arrowhead=none];
-        node[group=main];
-        1 -> 2 -> 3 -> 4 -> 5;
-        node[group=branch];
-        2 -> 6;
-        6 -> 10[style=dashed,label="+3"];
-        10 -> 4;
 subgraph cluster0 {
 node [style=filled,color=white];
 style=filled;
@@ -23,6 +17,12 @@ b0 -> b1 -> b2 -> b3;
 label = "process #2";
 color=blue
 }
+        node[group=main];
+        1 -> 2 -> 3 -> 4 -> 5;
+        node[group=branch];
+        2 -> 6;
+        6 -> 10[style=dashed,label="+3"];
+        10 -> 4;
 start -> a0;
 start -> b0;
 a1 -> b3;
