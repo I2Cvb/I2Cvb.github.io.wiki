@@ -1,19 +1,29 @@
 ![Alt text](http://g.gravizo.com/g?
 digraph G {
+        /* use comments to let the graph code breath
+         */
         rankdir="LR";
         bgcolor="transparent";
         /* 
-         * Define the forks
+         *         Define Repos
          */
         JB[shape=plaintext, label="Jeckyll-bootstrap"];
         JBTheme[shape=plaintext, label="JB-Theme"];
         JB4S[shape=plaintext, label="Jeckyll-bootstrap-4-scholars"];
         JBThemeI2cvb[shape=plaintext, label="JB-I2Cvb-Theme"];
+        I2Cvb.github.io[shape=plaintext, label="I2Cvb.github.io"];
+        /* 
+         *         Indicate forks
+         */
         JB -> JB4S [style=dashed, label=fork];
         JBTheme -> JBThemeI2cvb [style=dashed, label=fork];
-        /*
-         * use comments to let the graph code breath
+        /* 
+         *         Other
          */
+        node[shape=plaintext];
+        AAA;
+        BBB;
+        CCC;
         node[width=0.15, height=0.15, shape=point];
         edge[weight=2, arrowhead=none];
         node[group=main];
