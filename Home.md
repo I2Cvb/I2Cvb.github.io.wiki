@@ -4,7 +4,7 @@ digraph G {
          */
         rankdir="LR";
         bgcolor="transparent";
-        /* 
+        /*
          *         Define Repos
          */
         node[shape=plaintext];
@@ -13,33 +13,43 @@ digraph G {
         JB4S           [label="Jeckyll-bootstrap-4-scholars"];
         JBThemeI2cvb   [label="JB-I2Cvb-Theme"];
         I2CvbMain      [label="I2Cvb.github.io"];
-        /* 
+        /*
          *         Indicate forks
          */
         edge[style=dasehed, label=fork];
         JB -> JB4S;
         JBTheme -> JBThemeI2cvb;
-        /* 
+        /*
          *        Branches
          */
         node[shape=box];
         JB_master            [label="master"];
         JBTheme_master       [label="master"];
         JB4S_master          [label="master"];
-        JB4S_fork          [label="fork"];
         JB4S_ghpage          [label="gh-page"];
-        JBThemeI2cvb_master  [label="master"];
-        JBThemeI2cvb_ghpage  [label="gh-page"];
-        I2CvbMain_master     [label="master"];
-        I2CvbMain_xx     [label="xx"];
-        I2CvbMain_yy     [label="yy"];
-        I2CvbMain_zz     [label="zz"];
-        I2CvbMain_kk     [label="kk"];
-        /* 
+        JB_fork              [label="fork-ref"];
+        JB4S_i2cvb_theme_applied [label="i2cvb_theme_applied"];
+        JBThemeI2cvb_master    [label="master"];
+        JBThemeI2cvb_ghpage    [label="gh-page"];
+        I2CvbMain_master       [label="master"];
+        I2CvbMain_first_i2cvb  [label ="first_i2cvb"];
+        I2CvbMain_JB4Scholars_i2cvb_content   [label ="JB4Scholars-i2cvb-content"];
+        I2CvbMain_JB4Scholars_no_theme        [label ="JB4Scholars-no-theme"];
+        I2CvbMain_JB4Scholars_clone          [label ="JB4Sscholars-clone"];
+        /*
          *        Other
          */
         node[width=0.15, height=0.15, shape=point];
-        edge[weight=2, arrowhead=none];
+        edge[weight=2, arrowhead=none, label=none];
+        node[group=JB4ScholarsAA];
+        JB4Scholars -> AA0 -> AA1 
+        /*
+         *        Other
+         */
+        JB4S_master --> AA1
+        node[group=JB4ScholarsAB];
+        node[group=JB4ScholarsAC];
+        node[group=JB4ScholarsAB];
         node[group=main];
         1 -> 2 -> 3 -> 4 -> 5;
         node[group=branch];
