@@ -11,7 +11,7 @@ digraph G {
         JBTheme[shape=plaintext, label="JB-Theme"];
         JB4S[shape=plaintext, label="Jeckyll-bootstrap-4-scholars"];
         JBThemeI2cvb[shape=plaintext, label="JB-I2Cvb-Theme"];
-        I2Cvb.github.io[shape=plaintext, label="I2Cvb.github.io"];
+        main[shape=plaintext, label="I2Cvb.github.io"];
         /* 
          *         Indicate forks
          */
