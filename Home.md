@@ -4,7 +4,6 @@ digraph G {
         bgcolor="transparent";
         node[width=0.15,height=0.15,shape=point];
         edge[weight=2,arrowhead=none];
-        
         node[group=main];
         1 -> 2 -> 3 -> 4 -> 5;
         node[group=branch];
