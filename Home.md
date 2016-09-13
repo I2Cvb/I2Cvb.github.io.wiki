@@ -20,26 +20,7 @@ digraph G {
         JB -> JB4S;
         JBTheme -> JBThemeI2cvb;
         /*
-         *        Other
-         */
-        node[width=0.15, height=0.15, shape=point];
-        edge[weight=2, arrowhead=none];
-        JB4S           --> A;
-        JBThemeI2cvb   --> B;
-        I2CvbMain      --> C;
-        node[group=JB4ScholarsAA];
-        A -> AA0 -> AA1;
-        node[group=JB4ScholarsAB];
-        node[group=JB4ScholarsAC];
-        node[group=JB4ScholarsAB];
-        node[group=main];
-        1 -> 2 -> 3 -> 4 -> 5;
-        node[group=branch];
-        2 -> 6;
-        6 -> 10[style=dashed,label="+3"];
-        10 -> 4;
-        /*
-         *        Branches
+         *        Branche labels
          */
         node[shape=box];
         JB4S_master          [label="master"];
@@ -53,12 +34,24 @@ digraph G {
         I2CvbMain_JB4Scholars_i2cvb_content   [label ="JB4Scholars-i2cvb-content"];
         I2CvbMain_JB4Scholars_no_theme        [label ="JB4Scholars-no-theme"];
         I2CvbMain_JB4Scholars_clone          [label ="JB4Sscholars-clone"];
+        /*
+         *        Other
+         */
+        node[width=0.15, height=0.15, shape=point];
+        edge[weight=2, arrowhead=none];
+        JB4S           --> A;
+        node[group=JB4ScholarsAA];
+        A -> AA0 -> AA1;
         JB4S_master --> A;
         JB4S_ghpage --> A;
         JB_fork --> A;
         JB4S_i2cvb_theme_applied --> A;
+        node[group=JB4ScholarsAB];
+        JBThemeI2cvb   --> B;
         JBThemeI2cvb_master --> B;
         JBThemeI2cvb_ghpage --> B;
+        node[group=JB4ScholarsAB];
+        I2CvbMain      --> C;
         I2CvbMain_master --> C;
         I2CvbMain_first_i2cvb --> C;
         I2CvbMain_JB4Scholars_i2cvb_content --> C;
