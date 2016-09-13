@@ -10,5 +10,8 @@ digraph G {
         2 -> 6;
         6 -> 10[style=dashed,label="+3"];
         10 -> 4;
+        JB[shape=plaintext;label="Jeckyll-bootstrap"];
+        JB4S;
+        JB -> JB4S [label=fork];
 }
 )
