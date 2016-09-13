@@ -8,9 +8,9 @@ digraph G {
         JB[shape=plaintext, label="Jeckyll-bootstrap"];
         JBTheme[shape=plaintext, label="JB-Theme"];
         JB4S[shape=plaintext, label="Jeckyll-bootstrap-4-scholars"];
-        JBTheme-i2cvb[shape=plaintext, label="JB-I2Cvb-Theme"];
+        JBThemeI2cvb[shape=plaintext, label="JB-I2Cvb-Theme"];
         JB -> JB4S [style=dashed, label=fork];
-        JBTheme -> JBTheme-i2cvb [style=dashed, label=fork];
+        JBTheme -> JBThemeI2cvb [style=dashed, label=fork];
         /*
          * use comments to let the graph code breath
          */
