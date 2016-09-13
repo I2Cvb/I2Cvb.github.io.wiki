@@ -1,0 +1,1 @@
+[[https://raw.githubusercontent.com/TLmaK0/gravizo/master/README.md]]
