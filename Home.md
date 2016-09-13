@@ -40,17 +40,14 @@ digraph G {
         node[width=0.15, height=0.15, shape=point];
         edge[weight=2, arrowhead=none];
         JB4S --> A;
-        node[group=JB4ScholarsAA];
         A -> AA0 -> AA1;
         JB4S_master --> A;
         JB4S_ghpage --> A;
         JB_fork --> A;
         JB4S_i2cvb_theme_applied --> A;
-        node[group=JB4ScholarsAB];
         JBThemeI2cvb --> B;
         JBThemeI2cvb_master --> B;
         JBThemeI2cvb_ghpage --> B;
-        node[group=JB4ScholarsAB];
         I2CvbMain --> C;
         I2CvbMain_master --> C;
         I2CvbMain_first_i2cvb --> C;
